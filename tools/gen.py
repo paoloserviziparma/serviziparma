@@ -524,6 +524,7 @@ def course_page(key):
 # Un video locale in assets/video/<slug>.mp4 ha la precedenza sul video YouTube.
 POSTS = [
  ('studio-4','Studio 4','2026-11-12','8hwIuY5fYGQ','Studio',85),
+ ('webinar-novita-profis-27-ottobre-2026','Webinar – Novità Profis 27 Ottobre 2026','2026-10-27','GRsS-TEhsYA','Profis, Webinar',None),
  ('la-delega-unica','La Delega Unica','2025-12-23','xjpYblJDO4Q','Delega Unica',550),
  ('i-documenti-della-conservazione','I Documenti della Conservazione','2023-12-14','50ApMPf_gNA','Conservazione digitale, Profis',38),
  ('notifiche-web-sportello-conservazione','Notifiche Web – Sportello Conservazione','2023-12-11','Wdkw3liuqzc','Sportello Conservazione',112),
